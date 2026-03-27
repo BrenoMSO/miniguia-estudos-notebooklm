@@ -49,6 +49,9 @@
     <td>UNICAMP</td>
     <td><a href="https://prpg.unicamp.br/wp-content/uploads/sites/10/2025/01/livro-diretrizes-ia-1.pdf">Acessar</a></td>
   </tr>
+  <tr>
+    <td><a href="https://notebooklm.google.com/notebook/f5074d66-7c53-458e-b15d-5b22fda08ae3">Link do NotbookLM</a></td>
+  </tr>
 </table>
 
 <hr>
@@ -236,7 +239,6 @@
     </tr>
   </tbody>
 </table>
-
 <hr>
 
 <p align="center">Desenvolvido por <a href="https://github.com/BrenoMSO">Breno MSO</a></p>
